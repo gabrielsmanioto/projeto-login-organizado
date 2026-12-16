@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>cadastro</title>
+
+    <link rel="stylesheet" href="cadastro.css">
+
+</head>
+
+<body>
+
+    <div class="div_form">
+
+        <form
+            class="form_entrar" action="/cadastro"
+            method="POST"
+        >
+
+            <div class="lout">
+
+                <img
+                    class="logo"
+                    src="logo.png"
+                    alt="Logo"
+                >
+
+                <span class="titulo">
+                    Cadastrase-se já no Jovem empregado
+                </span>
+
+            </div>
+
+
+            <div class="campos">
+
+                <label for="Email">
+                    E-mail ou telefone
+                </label>
+
+                <input
+                    type="text"
+                    name="Email"
+                    id="Email"
+                    required
+                >
+
+            </div>
+
+
+            <div class="campos">
+
+                <label for="name">
+                    Nome do usuario
+                </label>
+
+                <div class="campos">
+
+                    <input
+                        type="text"
+                        name="User"
+                        id="User"
+                        required
+                    >
+
+                </div>
+
+
+                <label for="senha">
+                    Senha
+                </label>
+
+                <div class="input_senha">
+
+                    <input
+                        type="password"
+                        name="Senha"
+                        id="senha"
+                        required
+                    >
+
+                    <img
+                        id="olho"
+                        src="olho_senha.png"
+                        alt="Mostrar senha"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="button"
+            >
+
+                Aceite e Cadastra-se
+
+            </button>
+
+
+            <p class="clausula">
+
+                Ao clicar em Continuar para se cadastrar ou entrar, você aceita o
+
+                <a href="#">
+                    Contrato do Usuário
+                </a>,
+
+                a <a href="#">
+                    Política de Privacidade
+                </a> e a
+
+                <a href="#">
+                    Política de Cookies
+                </a> do Jovem Empregado.
+
+            </p>
+
+
+            <div class="divisor">
+
+                <hr>
+
+                <span>ou</span>
+
+                <hr>
+
+            </div>
+
+
+            <a href="#" class="google">
+
+                <img
+                    src="imgg.svg"
+                    alt="Google"
+                >
+
+                <span>
+                    Continuar com o Google
+                </span>
+
+            </a>
+
+
+            <p class="novo_usuario">
+
+                Já tem uma conta?
+
+                <a href="/login">
+                    Entrar
+                </a>
+
+            </p>
+
+        </form>
+
+    </div>
+
+
+    <script>
+
+        const olho = document.getElementById("olho");
+
+        const senha = document.getElementById("senha");
+
+        let olho_troca = false;
+
+
+        olho.addEventListener("click", () => {
+
+            if (olho_troca === false) {
+
+                olho.src = "olho_fechado.png";
+
+                senha.type = "text";
+
+                olho_troca = true;
+
+            } else {
+
+                olho.src = "olho_senha.png";
+
+                senha.type = "password";
+
+                olho_troca = false;
+
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>

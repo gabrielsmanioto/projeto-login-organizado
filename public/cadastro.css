@@ -1,0 +1,212 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f3f2ef;
+}
+
+
+/* Logo */
+.titulo {
+font-size: 25px;
+padding-left: 25px ;
+   font-weight: 500;
+}
+
+.logo{
+
+    width:35px;
+    border-radius: 20%;margin-bottom: 10px;
+}
+
+
+.lout{
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+/* Centralizar formulário */
+
+.div_form{
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items:center;
+    margin-top:10px;
+    margin-bottom: 10px;
+}
+
+.novo_usuario{
+    padding-top: 20px;
+    text-align: center;
+}
+
+/* Formulário */
+
+.form_entrar{
+    width:400px;
+    background:white;
+    padding:35px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.08);
+}
+
+.form_entrar h1{
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+.form_entrar p{
+    font-size:16px;
+    color:#444;
+}
+
+.form_entrar p a{
+    color:#0A66C2;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* Botão Google e Email */
+
+.google{
+    width:100%;
+    height:52px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+
+    border:1px solid #666;
+    border-radius:30px;
+
+    text-decoration:none;
+    color:#444;
+    font-weight:bold;
+
+    margin-top:18px;
+}
+
+.google:hover{
+    background:#f5f5f5;
+}
+
+.google img{
+    width:22px;
+}
+
+/* Texto dos contratos */
+
+.clausula{
+    font-size:13px ;
+    margin-top:20px;
+    line-height:1.5;
+    color:#666;
+}
+
+.clausula a{
+    color:#0A66C2;
+    text-decoration:none;
+}
+
+/* Divisor */
+
+.divisor{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin:25px 0;
+}
+
+.divisor hr{
+    flex:1;
+    border:none;
+    border-top:1px solid #ccc;
+}
+
+/* Campos */
+
+.campos{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:20px;
+}
+
+.campos label{
+    margin-bottom:8px;
+    color:#444;
+}
+
+.campos input{
+    width:100%;
+    height:30px;
+    border:1px solid #666;
+    border-radius:4px;
+    padding:0 15px;
+    font-size:16px;
+}
+
+/* Campo senha */
+
+.input_senha{
+    position:relative;
+}
+
+.input_senha input{
+    padding-right:50px;
+}
+
+#olho{
+    width:24px;
+    position:absolute;
+    right:18px;
+    top:50%;
+    transform:translateY(-50%);
+    cursor:pointer;
+    border-radius: 100%;
+    background: #f3f2f2;
+    padding: 2px;
+}
+
+#olho:hover{
+    background: #cacaca;
+}
+
+/* Esqueceu senha */
+
+.esqueceu{
+    display:inline-block;
+    margin-bottom:25px;
+    color:#0A66C2;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* Checkbox */
+
+/* Botão Entrar */
+
+.button{
+    width:100%;
+    height:40px;
+
+    border:none;
+    border-radius:40px;
+
+    background:#024f9c;
+    color:white;
+
+    font-size:15px;
+    font-weight:bold;
+
+    cursor:pointer;
+}
+
+.button:hover{
+    background:#0174e7;
+}

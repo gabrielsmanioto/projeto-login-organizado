@@ -1,0 +1,155 @@
+body{
+    margin-left: 6%;
+    margin-right: 6%;
+    font-family: 'Roboto', sans-serif;
+  overflow: hidden;
+
+    
+    /* Coloca a imagem gerada de fundo apenas nesse lado direito */
+    background-image: url('body.jpg'); 
+    background-size:auto; /* Faz a onda preencher o bloco inteiro */
+    background-position: center left; /* Ajusta para mostrar o começo das ondas */
+    background-repeat: no-repeat;
+  
+    
+    
+}
+.lout{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding-top: 1%;
+    padding-left: 2%;
+    padding-right: 2%;
+    
+}
+.entrar{
+    color: rgb(16, 87, 192);
+    font-size: 20px;
+    background-color: white; 
+    color: #0055ff;
+    padding: 12px 24px;
+    border: solid 1px;
+    border-radius: 50px; 
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.entrar:hover{
+  background-color:#d2e1ff ; 
+    border: solid 1px #0055ff;
+}
+
+
+
+
+.cadastrar{
+    color: white;
+    font-size: 20px;
+    background-color: rgb(16, 87, 192);
+    padding: 12px 24px;
+    border-radius: 50px; 
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.cadastrar:hover{
+      background-color: rgb(14, 62, 134);
+}
+
+a {
+  text-decoration: none;
+  color: #3a6fff;
+}
+
+
+.logo{
+    width: 60px;
+    border-radius: 10%;
+}
+
+.convite{
+    display: flex;
+     width: 100%;
+    align-items: center;
+    padding-left: 2%;
+    padding-right: 2%;
+
+   
+
+}
+.texto_carreira{
+    font-size: 45px;
+  color: rgb(255, 255, 255);
+    line-height: 1.2;
+
+}
+.convite_row{
+    display: flex;
+width: 50%;
+    flex-direction: column;
+    padding-right: 10%;
+}
+
+.convite_img{
+width: 50%;
+}
+
+.img_estudante{
+    position: absolute;
+    bottom: 40px;
+    right: 9%;
+    width: 350px;
+
+
+  transform: scaleX(-1) rotate(30deg);
+}
+
+
+.google{ 
+    display: flex;
+   color: white;
+    font-size: 15px;
+    background-color: rgb(16, 87, 192);
+    padding: 10px 20px;
+    border-radius: 50px; 
+    font-weight: 500;
+    cursor: pointer;
+    justify-content: center;
+     width: 60%;
+     
+}
+.google img {
+    width: 5%;
+    padding-right:5px ;
+}
+
+.google:hover{
+      background-color: rgb(21, 98, 214);
+}
+
+.Email{
+    display: flex;
+    font-size: 15px;
+    background-color: white; 
+    color: #2b2929;
+    padding: 12px 20px;
+    border: solid 1px #2b2929;
+    border-radius: 50px; 
+    font-weight: 500;
+    cursor: pointer;
+    justify-content: center;
+    width: 60%;
+}
+
+.Email:hover{
+      background-color: rgb(187, 186, 186); 
+}
+
+.clausula{
+    width:65% ;
+    font-size: 12px;
+    color: #414141;
+    text-align: center;
+    line-height: 1.5;
+}

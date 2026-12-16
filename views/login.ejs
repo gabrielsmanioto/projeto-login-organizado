@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Entrar</title>
+
+    <link rel="stylesheet" href="entrar.css">
+
+</head>
+
+<body>
+
+    <div class="div_form">
+
+        <form class="form_entrar" action="/login" method="POST">
+
+            <div class="letra">
+
+                <img class="logo" src="logo.png" alt="Logo">
+
+                <h1>Entrar</h1>
+
+            </div>
+
+
+            <p>
+
+                Novo usuário?
+
+                <a href="/cadastro">Cadastre-se agora</a>
+
+            </p>
+
+
+            <a href="#" class="google">
+
+                <img src="imgg.svg" alt="Google">
+
+                Continue com o Google
+
+            </a>
+
+
+            <a href="#" class="Email">
+
+                Entrar com iphone
+
+            </a>
+
+
+            <p class="clausula">
+
+                Ao clicar em Continuar para se cadastrar ou entrar, você aceita o
+
+                <a href="#">Contrato do Usuário</a>,
+
+                a <a href="#">Política de Privacidade</a> e a
+
+                <a href="#">Política de Cookies</a> do Jovem Empregado.
+
+            </p>
+
+
+            <div class="divisor">
+
+                <hr>
+
+                <span>ou</span>
+
+                <hr>
+
+            </div>
+
+
+            <div class="campos">
+
+                <label for="Email">E-mail ou telefone</label>
+
+                <input
+                    type="text"
+                    name="Email"
+                    id="Email"
+                    required
+                >
+
+            </div>
+
+
+            <div class="campos">
+
+                <label for="senha">Senha</label>
+
+                <div class="input_senha">
+
+                    <input
+                        type="password"
+                        name="Senha"
+                        id="senha"
+                        required
+                    >
+
+                    <img
+                        id="olho"
+                        src="olho_senha.png"
+                        alt="Mostrar senha"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <a href="#" class="esqueceu">
+
+                Esqueceu a senha?
+
+            </a>
+
+
+            <div class="lembrar">
+
+                <input
+                    type="checkbox"
+                    id="manter"
+                >
+
+                <label for="manter">
+
+                    Manter acesso
+
+                </label>
+
+            </div>
+
+
+            <button
+                class="button"
+                type="submit"
+            >
+
+                Entrar
+
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+
+    <% if (typeof alert !== 'undefined' && alert) { %>
+
+        <script>
+
+            Swal.fire({
+
+                title: '<%= alertTitle %>',
+
+                text: '<%= alertMenssagem %>',
+
+                icon: '<%= alertIcon %>',
+
+                showConfirmButton: <%= showConfirmButton %>,
+
+                timer: <%= timer %>
+
+            }).then(() => {
+
+                window.location = "/<%= rota %>";
+
+            });
+
+        </script>
+
+    <% } %>
+
+
+    <script>
+
+        const olho = document.getElementById("olho");
+
+        const senha = document.getElementById("senha");
+
+        let olho_troca = false;
+
+
+        olho.addEventListener("click", () => {
+
+            if (!olho_troca) {
+
+                olho.src = "olho_fechado.png";
+
+                senha.type = "text";
+
+                olho_troca = true;
+
+            } else {
+
+                olho.src = "olho_senha.png";
+
+                senha.type = "password";
+
+                olho_troca = false;
+
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>
